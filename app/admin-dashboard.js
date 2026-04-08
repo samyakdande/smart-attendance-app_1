@@ -17,7 +17,7 @@ export default function AdminDashboardScreen() {
             <Button
               icon="account-plus"
               mode="contained"
-              onPress={() => router.push({ pathname: '/faceio', params: { mode: 'enroll' } })}
+              onPress={() => router.push({ pathname: '/face-enroll' })}
               style={styles.button}
             >
               Register New User
@@ -25,7 +25,7 @@ export default function AdminDashboardScreen() {
             <Button
               icon="calendar-check"
               mode="contained"
-              onPress={() => router.push({ pathname: '/faceio', params: { mode: 'auth', mark: '1' } })}
+              onPress={() => router.push({ pathname: '/face-auth', params: { mark: '1' } })}
               style={styles.button}
             >
               Mark Attendance

@@ -17,7 +17,7 @@ export default function UserLoginScreen() {
           <Button
             mode="contained"
             icon="camera"
-            onPress={() => router.push({ pathname: '/faceio', params: { mode: 'auth' } })}
+            onPress={() => router.push({ pathname: '/face-auth' })}
           >
             Scan Face to Login
           </Button>
